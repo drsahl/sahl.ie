@@ -1,0 +1,11 @@
+
+.learning { padding-block:clamp(2.3rem,5vw,4.25rem) clamp(2.5rem,5vw,4.5rem); }
+.learning-intro h1 { margin:0; }
+.learning-intro p { margin:.65rem 0 0; font-size:1.15rem; color:var(--secondary); }
+.learning-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(1.75rem,3.5vw,3.5rem); margin-top:clamp(1.8rem,4vw,3rem); }
+.learning-grid h2 { margin:0 0 .75rem; font-size:1.45rem; }
+.reading-link { display:grid; gap:.2rem; padding:.85rem 0; border-top:1px solid var(--line); color:var(--ink); text-decoration:none; }
+.reading-link strong { font-size:1.06rem; font-weight:610; }
+.reading-link span { font-size:.98rem; color:var(--secondary); }
+.reading-link:hover strong { text-decoration:underline; color:var(--accent); }
+@media(max-width:40rem){.learning-grid {grid-template-columns:1fr;}}

@@ -3,56 +3,67 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>General practice · Dr Sahl Musa</title>
-  <meta name="description" content="Browse practice equipment, find GP training resources and explore the projects and professional profile of Dr Sahl Musa.">
+  <meta name="description" content="Find healthcare and support in Ireland, browse practice equipment, open clinical guidance and try the GPOS consultation worksheet.">
   <link rel="canonical" href="https://sahl.ie/">
   <link rel="icon" href="brand/editorial-favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="home.css">
+  <title>General practice in Ireland · Dr Sahl Musa</title>
   <script>
-    if (['#experience', '#contact'].includes(location.hash)) {
-      location.replace('cv/' + location.hash);
-    }
+    if (['#experience', '#contact'].includes(location.hash)) location.replace('cv/' + location.hash);
   </script>
 </head>
 <body class="portal">
   <a class="skip" href="#main">Skip to content</a>
   <header class="header"><div class="wrap nav">
-    <a class="brand" href="./" aria-label="Dr Sahl Musa, home"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="brand/editorial-primary-dark.svg">
-      <img src="brand/editorial-primary-light.svg" alt="Dr Sahl Musa" width="157" height="30">
-    </picture></a>
-    <span class="location">Mid-West Ireland</span>
+    <a class="wordmark" href="./" aria-label="Dr Sahl Musa, home">Dr Sahl Musa</a>
+    <nav aria-label="Main navigation"><a href="#new-to-ireland">New to Ireland</a><a href="https://stellarmed.ie/gpos/">GPOS trial</a><a href="#profiles">Profiles</a></nav>
   </div></header>
-  <main id="main" class="wrap" tabindex="-1">
-    <div class="introduction">
-      <h1>General practice</h1>
-      <p>For GP trainees, clinicians and suppliers.</p>
+  <main id="main" class="wrap home" tabindex="-1">
+    <section class="front" aria-labelledby="home-heading">
+      <img class="front-photo" src="brand/practice-still-life.webp" width="1300" height="867" alt="" fetchpriority="high">
+      <div class="front-copy">
+        <h1 id="home-heading">General practice<br>in Ireland.</h1>
+        <div class="front-links"><a class="front-primary" href="equipment-suppliers/">Browse equipment</a><a class="front-secondary" href="https://stellarmed.ie/resources/">Clinical library</a></div>
+      </div>
+    </section>
+    <div class="home-grid">
+      <section id="new-to-ireland" aria-labelledby="guide-heading">
+        <h2 id="guide-heading">New to Ireland?</h2>
+        <p>Healthcare, rights and local support.</p>
+        <ul class="directory">
+          <li><a href="https://www2.hse.ie/services/find-a-gp/">Find a GP near you <span>HSE</span></a></li>
+          <li><a href="https://www2.hse.ie/services/schemes-allowances/medical-cards/applying/apply/">Apply for a medical card <span>HSE</span></a></li>
+          <li><a href="https://education.sahl.ie/">Read the Rights Guide</a></li>
+        </ul>
+        <div class="languages" aria-label="Read the Rights Guide in your language">
+          <a lang="ar" dir="rtl" href="https://education.sahl.ie/?lang=ar">العربية</a>
+          <a lang="fr" href="https://education.sahl.ie/?lang=fr">Français</a>
+          <a lang="so" href="https://education.sahl.ie/?lang=so">Soomaali</a>
+          <a lang="uk" href="https://education.sahl.ie/?lang=uk">Українська</a>
+          <a lang="ru" href="https://education.sahl.ie/?lang=ru">Русский</a>
+        </div>
+      </section>
+      <section aria-labelledby="clinic-heading">
+        <h2 id="clinic-heading">For clinicians</h2>
+        <p>Consultation tools and GP training.</p>
+        <ul class="directory">
+          <li><a href="https://stellarmed.ie/gpos/">Try GPOS <span>Fictional cases</span></a></li>
+          <li><a href="education/">Explore GP education</a></li>
+          <li><a href="equipment-suppliers/#local-suppliers">Find equipment suppliers</a></li>
+        </ul>
+      </section>
+      <section id="profiles" aria-labelledby="profile-heading">
+        <h2 id="profile-heading">Profiles &amp; projects</h2>
+        <p>Clinical experience and published work.</p>
+        <ul class="directory">
+          <li><a id="experience" href="cv/">Dr Sahl Musa <span>CV</span></a></li>
+          <li><a href="https://saniya.ie/">Dr Saniya Manzoor Bhat <span>CV</span></a></li>
+          <li><a href="education/open-data/">GP access in Limerick</a></li>
+        </ul>
+      </section>
     </div>
-    <nav class="destinations" aria-label="Explore the site">
-      <a class="destination market-card" href="equipment-suppliers/" aria-labelledby="market-name" aria-describedby="market-description">
-        <span class="illustration" aria-hidden="true"><span class="case"><i></i></span></span>
-        <span class="card-copy"><strong id="market-name">Equipment market</strong>
-          <span id="market-description">Browse clinical tools, compare suppliers and build a shortlist for your practice.</span>
-        </span>
-        <span class="card-action" aria-hidden="true">Browse the catalogue</span>
-      </a>
-      <a class="destination education-card" href="education/" aria-labelledby="education-name" aria-describedby="education-description">
-        <span class="illustration" aria-hidden="true"><span class="book"><i></i><b></b></span></span>
-        <span class="card-copy"><strong id="education-name">Education</strong>
-          <span id="education-description">Find clinical references, training guides and reading for Irish general practice.</span>
-        </span>
-        <span class="card-action" aria-hidden="true">Explore the library</span>
-      </a>
-      <a class="destination profile-card" id="experience" href="cv/" aria-labelledby="profile-name" aria-describedby="profile-description">
-        <span class="illustration" aria-hidden="true"><span class="folio"><i></i></span></span>
-        <span class="card-copy"><strong id="profile-name">Projects &amp; CV</strong>
-          <span id="profile-description">Explore my work on access to care in Limerick and read my professional profile.</span>
-        </span>
-        <span class="card-action" aria-hidden="true">View my work</span>
-      </a>
-    </nav>
   </main>
-  <footer class="footer"><div class="wrap foot"><span>Dr Sahl Musa</span><a id="contact" href="mailto:me@sahl.ie">Professional contact</a></div></footer>
+  <footer class="footer"><div class="wrap foot"><span>Dr Sahl Musa · Mid-West Ireland</span><a id="contact" href="mailto:me@sahl.ie">Professional enquiries</a></div></footer>
 </body>
 </html>

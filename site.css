@@ -3,3 +3,25 @@
 .private-review{border-top:1px solid var(--line);padding-top:2rem}.referrals span{color:var(--secondary)}
 @media(max-width:40rem){table{min-width:0}td,th{padding:.55rem .4rem;overflow-wrap:anywhere}table{font-size:.875rem}}
 .guide-section{margin-top:2.5rem;padding-top:1.75rem;border-top:1px solid var(--line)}.guide-section p{color:var(--secondary);max-width:62ch;margin:.55rem 0 .25rem}.guide-section a{display:inline-flex;align-items:center;min-height:44px}
+
+/* Shared navigation, colour and type across the public practice pages. */
+:root { --paper:#fbfcfd; --panel:#edf2f5; --ink:#142731; --secondary:#4f6069; --line:#d2dce1; --accent:#14557c; --button:#164d69; --press:#10394f; --on:#fff; }
+@media (prefers-color-scheme:dark) {
+  :root { --paper:#101a20; --panel:#192930; --ink:#f1f5f5; --secondary:#b1c0c8; --line:#36454d; --accent:#9bcee8; --button:#91c6e1; --press:#b1d9eb; --on:#10222c; }
+}
+body { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
+.wrap { width:min(74rem,calc(100% - clamp(2rem,7vw,6rem))); }
+.nav { min-height:3.8rem; }
+.wordmark { display:inline-flex; align-items:center; min-height:44px; color:var(--ink); font-size:1.18rem; font-weight:650; letter-spacing:-.045em; text-decoration:none; }
+.nav nav { gap:0 clamp(.7rem,2vw,1.5rem); }
+.nav nav a { font-size:.9rem; }
+.header { background:var(--paper); }
+.skip { z-index:10; }
+@media(max-width:40rem) {
+  .nav { justify-content:space-between; padding-top:0; gap:0 .8rem; }
+  .portal .nav nav { gap:.65rem; }
+}
+@media(max-width:24rem) {
+  .portal .nav { justify-content:flex-start; }
+  .portal .nav nav a { min-height:40px; }
+}

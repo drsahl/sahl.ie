@@ -22,3 +22,6 @@
   .profile-intro, .profile > section { padding: 1rem 0; }
   .history div, article { break-inside: avoid; }
 }
+
+.profile-sections { display:flex; gap:0 1.25rem; margin-top:.8rem; }
+.profile-sections a { color:var(--accent); text-decoration:underline; font-size:.94rem; }

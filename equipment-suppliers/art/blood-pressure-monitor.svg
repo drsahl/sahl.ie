@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 360">
+<title>Illustration of a manual blood pressure monitor</title>
+<defs>
+ <linearGradient id="cuff" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#606372"/><stop offset=".48" stop-color="#474a57"/><stop offset="1" stop-color="#22242e"/></linearGradient>
+ <linearGradient id="ring" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#9a9da7"/><stop offset=".4" stop-color="#4f5260"/><stop offset="1" stop-color="#242531"/></linearGradient>
+ <linearGradient id="bulb"><stop stop-color="#595c6a"/><stop offset=".48" stop-color="#3c3e4a"/><stop offset="1" stop-color="#282a33"/></linearGradient>
+ <filter id="shadow" x="-25%" y="-110%" width="150%" height="320%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<ellipse cx="291" cy="272" rx="163" ry="15" fill="#26262f" opacity=".34" filter="url(#shadow)"/>
+<g transform="rotate(-8 288 180)" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M136 132c-17 11-24 38-12 56 7 12 25 16 48 13l149-18c24-3 33-15 32-37l-4-44c-3-17-19-27-42-24L152 93q-22 2-30 20c-5 11 2 17 14 19Z" fill="url(#cuff)" stroke="#777b89" stroke-width="2.25"/>
+ <path d="m139 115 178-20q21-2 24 16l2 33q1 23-18 25L151 191q-22 1-24-15" fill="none" stroke="#9799a5" stroke-width="1.55" opacity=".65"/>
+ <path d="m159 104 3 80m13-77 4 75" stroke="#353747" fill="none" stroke-width="1.7" opacity=".75"/>
+ <path d="M162 197c28 35 75 54 107 49 33-5 35-27 8-35-21-7-60-8-71 15-14 30 33 51 84 46 41-4 75-24 91-50" fill="none" stroke="#2b2d36" stroke-width="8.5"/>
+ <path d="M162 197c28 35 75 54 107 49 33-5 35-27 8-35-21-7-60-8-71 15-14 30 33 51 84 46 41-4 75-24 91-50" fill="none" stroke="#727481" stroke-opacity=".85" stroke-width="1.75"/>
+ <path d="M382 156c-10 19-13 35-12 55 2 17 12 34 28 34 25 0 35-40 24-70l-10-24Z" fill="url(#bulb)" stroke="#666976" stroke-width="2.2"/>
+ <path d="M415 174c15 20 28 29 36 42l-12 4c-9-6-16-16-22-27" fill="url(#ring)" stroke="#737580" stroke-width="1.5"/>
+ <path d="M372 184c-2 11-2 24 2 34m38-31c2 11 1 23-4 35" fill="none" stroke="#797b88" stroke-width="1.6" opacity=".7"/>
+ <circle cx="388" cy="126" r="52" fill="url(#ring)" stroke="#838793" stroke-width="2.2"/>
+ <circle cx="388" cy="126" r="42.5" fill="#ececf0" stroke="#23242d" stroke-width="2.5"/>
+ <circle cx="388" cy="126" r="34" fill="none" stroke="#696b75" stroke-width="2.7" stroke-dasharray="1.4 3.94"/>
+ <path d="m365 152 6-7m-13-12 8-2m-5-22 8 3m12-16 2 8m16-6-3 8m22 8-8 3m10 18-8-2m-6 18-5-6" fill="none" stroke="#41434c" stroke-width="1.7"/>
+ <path d="m388 126 21-12-19 16Z" fill="#383b47"/>
+ <circle cx="388" cy="126" r="3.4" fill="#5c5e6b"/>
+ <path d="M359 116q6-19 25-23" fill="none" stroke="#fcfcfd" stroke-width="2" opacity=".8"/>
+</g></svg>

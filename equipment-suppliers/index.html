@@ -2,8 +2,8 @@
 <html lang="en-IE">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Compare practice equipment, check Irish supplier links and print a personal shortlist. Free to use, with no commission.">
-  <title>Practice Equipment · Dr Sahl Musa</title>
+  <meta name="description" content="Browse general practice equipment, follow Irish supplier links and print a personal shortlist. Free to use, with no commission.">
+  <title>Practice Equipment · Market · Dr Sahl Musa</title>
   <link rel="canonical" href="https://sahl.ie/equipment-suppliers/">
   <link rel="stylesheet" href="../site.css"><link rel="stylesheet" href="./market.css">
   <link rel="icon" href="../brand/editorial-favicon.svg" type="image/svg+xml">
@@ -13,72 +13,77 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="header"><div class="wrap nav">
   <a class="brand" href="../"><picture><source media="(prefers-color-scheme: dark)" srcset="../brand/editorial-primary-dark.svg"><img src="../brand/editorial-primary-light.svg" alt="Dr Sahl Musa" width="157" height="30"></picture></a>
-  <nav aria-label="Main navigation"><a href="../education/">Education</a><a href="./" aria-current="page">Practice Equipment</a><a href="../#experience">CV</a></nav>
+  <nav aria-label="Main navigation"><a href="../education/">Education</a><a href="../market/" aria-current="true">Market</a><a href="../#experience">CV</a></nav>
 </div></header>
 <main id="main">
-  <div class="market-intro"><div class="wrap opening">
-    <div><p class="kicker">For Irish general practice</p><h1>Practice equipment</h1>
-      <p class="intro-copy">Find the item, check the supplier’s price and keep a shortlist for your practice.</p>
-      <a class="action hero-action" href="#equipment">Browse equipment <span aria-hidden="true">↓</span></a>
-    </div>
-    <svg class="frontispiece" aria-hidden="true" focusable="false" viewBox="0 0 360 180" xmlns="http://www.w3.org/2000/svg">
-      <g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
-        <g transform="translate(49 6) rotate(-9 96 87)">
-          <path class="surface" d="M37 69Q38 55 55 53L169 47Q188 46 197 61L219 113Q223 128 210 133L86 146Q74 147 64 140L37 119Q32 115 33 104Z"/>
-          <path d="M76 58Q67 65 67 75L68 120Q69 136 83 145M78 61L169 54Q184 53 187 64L208 116Q211 126 202 128L90 140Q82 140 80 132L77 98"/>
-          <path class="quiet" d="M91 85L174 78Q180 77 182 84L191 109Q192 115 185 116L98 124Q93 124 92 119Z"/>
-          <path class="quiet" d="M92 93L178 86M103 96v5m4-6v4"/>
-          <path class="surface" d="M86 53L88 39Q89 30 100 29L131 26Q141 25 144 33L151 48L143 49L137 35Q136 33 132 34L102 36Q96 36 96 41L95 52Z"/>
-          <path class="quiet" d="M44 76L57 75M43 82L58 81M52 61l7-1"/>
-        </g>
-        <g transform="translate(231 78) rotate(23 35 54)">
-          <path class="surface" d="M29 36H44L43 92Q43 98 37 98H34Q28 98 28 92Z"/>
-          <path d="M27 37L24 25Q23 19 29 15L41 6Q45 3 48 7L53 14Q56 19 51 24L44 36Z"/>
-          <path class="surface" d="M26 27L18 26L11 21L13 16L26 17M11 21L8 21L9 16L13 16"/>
-          <ellipse cx="46" cy="15" rx="4" ry="6" transform="rotate(-27 46 15)"/>
-          <path class="quiet" d="M33 47v35M36 47v35M39 47v35M29 87h14"/>
-        </g>
-      </g>
-    </svg>
-  </div></div>
+  <div class="wrap opening">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="../market/">Market</a><svg viewBox="0 0 7 11" width="7" height="11" fill="none" stroke="currentColor" aria-hidden="true"><path d="m1 1 4.5 4.5L1 10"/></svg><span aria-current="page">Practice Equipment</span></nav>
+    <h1>Practice equipment</h1>
+    <p class="intro-copy">Supplier links, prices and a private shortlist for Irish general practice.</p>
+  </div>
   <section class="wrap catalogue" id="equipment" aria-labelledby="equipment-title">
-    <div class="section-top"><div><h2 id="equipment-title">Equipment directory</h2><p class="sub">A price for one item is not a group quote.</p></div>
-      <a class="list-link js-only" href="#shortlist" hidden><svg aria-hidden="true" width="15" height="18" viewBox="0 0 16 19" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 2h11v14.5L8 13l-5.5 3.5Z"/></svg>Your shortlist <span id="list-count">0</span></a>
+    <div class="section-top">
+      <h2 id="equipment-title">Equipment catalogue</h2>
+      <div class="rail-tools">
+        <a class="list-link js-only" href="#shortlist" hidden><svg aria-hidden="true" width="15" height="18" viewBox="0 0 16 19" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 2h11v14.5L8 13l-5.5 3.5Z"/></svg>Shortlist <span id="list-count">0</span></a>
+        <div class="rail-arrows js-only" hidden>
+          <button type="button" id="rail-prev" aria-label="Previous products" aria-controls="equipment-rail" aria-disabled="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m11.5 4-5 5 5 5"/></svg></button>
+          <button type="button" id="rail-next" aria-label="Next products" aria-controls="equipment-rail" aria-disabled="false"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 4 5 5-5 5"/></svg></button>
+        </div>
+      </div>
     </div>
-    <ul class="items">
-      <li><article class="item" id="suture-pad" data-supplier="Flashpoint Systems">
-        <div class="item-text"><p class="supplier">Flashpoint Systems</p><h3>Suture training pad</h3><p class="detail">DM-CS6609. Practice pad only; instruments are not included.</p>
-          <div class="source-links"><a data-primary href="https://flashpointsystems.ie/shop/training/specialist-manikins-simulators-training/im-iv-io/suture-training-padtpe/" target="_blank" rel="noopener noreferrer">Supplier’s product page<span aria-hidden="true" class="ext"></span><span class="sr"> (opens in a new tab)</span></a></div>
-        </div><div class="item-aside">
-          <div class="pricing"><p class="price">€46.13 <small>each</small></p><p class="price-note">Incl. VAT. Delivery extra.<br>Retail price checked 7 Dec 2026.</p></div>
-          <button class="save js-only" type="button" hidden aria-pressed="false" aria-label="Save Suture training pad to your shortlist"><span class="save-sign" aria-hidden="true">+</span><span class="save-text">Save to shortlist</span></button>
+    <p id="rail-help" class="sr">Scroll to browse four items. Use the left and right arrow keys when the catalogue is focused, or Tab to visit each product’s links.</p>
+    <div class="rail" id="equipment-rail" role="region" aria-label="Scrollable equipment listings" aria-describedby="rail-help" tabindex="0">
+      <ul class="items" role="list">
+      <li><article class="item" id="suture-pad" aria-labelledby="suture-pad-title" data-supplier="Flashpoint Systems">
+        <figure class="product-art"><img src="./art/training-pad.svg" width="576" height="360" alt="" decoding="async"><figcaption>Illustration</figcaption></figure>
+        <div class="item-body">
+          <div class="item-text"><p class="supplier">Flashpoint Systems</p><h3 id="suture-pad-title">Suture training pad</h3><p class="detail">DM-CS6609. Pad only; instruments are not included.</p></div>
+          <div class="pricing"><p class="price" data-unit-price>€46.13 <small>each</small></p><p class="price-note">Incl. VAT. Delivery extra.</p></div>
+          <div class="item-actions"><div class="source-links"><a data-source data-primary href="https://flashpointsystems.ie/shop/training/specialist-manikins-simulators-training/im-iv-io/suture-training-padtpe/" target="_blank" rel="noopener noreferrer">Supplier product page<span class="ext" aria-hidden="true"></span><span class="sr"> (opens in a new tab)</span></a></div>
+          <button class="save js-only" type="button" hidden aria-pressed="false" aria-label="Save Suture training pad to your shortlist"><span class="save-sign" aria-hidden="true">+</span><span class="save-text">Save to shortlist</span></button></div>
         </div>
       </article></li>
-      <li><article class="item" id="otoscope" data-supplier="Fitzmedical Supplies">
-        <div class="item-text"><p class="supplier">Fitzmedical Supplies</p><h3>LuxaScope Auris otoscope</h3><p class="detail">LED, 2.5 V. See the exact model at Luxamed; ask Fitzmedical for a price.</p>
-          <div class="source-links"><a data-primary href="https://www.luxamed.de/en/products/otoscopes/luxascope-auris-led-2-5-v" target="_blank" rel="noopener noreferrer">Manufacturer’s model page<span aria-hidden="true" class="ext"></span><span class="sr"> (opens in a new tab)</span></a><a data-enquiry href="https://fitzmedicalsupplies.ie/product-category/ent/otoscope-sets/" target="_blank" rel="noopener noreferrer">Supplier’s range<span aria-hidden="true" class="ext"></span><span class="sr"> (opens in a new tab)</span></a></div>
-        </div><div class="item-aside"><div class="pricing"><p class="price enquiry-price">Ask the supplier</p><p class="price-note">No public quote for this model.</p></div>
-          <button class="save js-only" type="button" hidden aria-pressed="false" aria-label="Save LuxaScope Auris otoscope to your shortlist"><span class="save-sign" aria-hidden="true">+</span><span class="save-text">Save to shortlist</span></button>
+      <li><article class="item" id="otoscope" aria-labelledby="otoscope-title" data-supplier="Fitzmedical Supplies">
+        <figure class="product-art"><img src="./art/otoscope.svg" width="576" height="360" alt="" decoding="async"><figcaption>Illustration</figcaption></figure>
+        <div class="item-body">
+          <div class="item-text"><p class="supplier">Fitzmedical Supplies</p><h3 id="otoscope-title">LuxaScope Auris otoscope</h3><p class="detail">LED, 2.5 V. Check price and availability with Fitzmedical.</p></div>
+          <div class="pricing"><p class="price enquiry-price">Ask the supplier</p><p class="price-note">No public price confirmed.</p></div>
+          <div class="item-actions"><div class="source-links"><a data-source data-primary href="https://www.luxamed.de/en/products/otoscopes/luxascope-auris-led-2-5-v" target="_blank" rel="noopener noreferrer">Manufacturer’s product page<span class="ext" aria-hidden="true"></span><span class="sr"> (opens in a new tab)</span></a><a data-source href="https://fitzmedicalsupplies.ie/product-category/ent/otoscope-sets/" target="_blank" rel="noopener noreferrer">Fitzmedical’s otoscope range<span class="ext" aria-hidden="true"></span><span class="sr"> (opens in a new tab)</span></a><a data-source data-pdf href="https://www.luxamed.de/en/component/phocadownload/category/4-gebrauchsanweisungen?Itemid=144&amp;download=15%3Aluxamed-r-luxascope-kombi-auris-cct-dermatoscope-cct-oculus-cct-c1-1010-g-2#page=14" target="_blank" rel="noopener noreferrer">Manufacturer instructions (PDF)<span class="ext" aria-hidden="true"></span><span class="sr"> (opens in a new tab)</span></a></div>
+          <button class="save js-only" type="button" hidden aria-pressed="false" aria-label="Save LuxaScope Auris otoscope to your shortlist"><span class="save-sign" aria-hidden="true">+</span><span class="save-text">Save to shortlist</span></button></div>
         </div>
       </article></li>
-      <li><article class="item" id="home-visit-bag" data-supplier="SkillShop">
-        <div class="item-text"><p class="supplier">SkillShop</p><h3>CorrMed home visit bag</h3><p class="detail">Ask SkillShop for the current model, included pouches and delivery.</p>
-          <div class="source-links"><a data-primary href="https://skillshop.ie/pages/contact" target="_blank" rel="noopener noreferrer">Contact SkillShop<span aria-hidden="true" class="ext"></span><span class="sr"> (opens in a new tab)</span></a><a data-enquiry href="https://skillshop.ie/pages/corrmed" target="_blank" rel="noopener noreferrer">Supplier’s CorrMed range<span aria-hidden="true" class="ext"></span><span class="sr"> (opens in a new tab)</span></a></div>
-        </div><div class="item-aside"><div class="pricing"><p class="price enquiry-price">Ask the supplier</p><p class="price-note">No direct link to the current model.</p></div>
-          <button class="save js-only" type="button" hidden aria-pressed="false" aria-label="Save CorrMed home visit bag to your shortlist"><span class="save-sign" aria-hidden="true">+</span><span class="save-text">Save to shortlist</span></button>
+      <li><article class="item" id="home-visit-bag" aria-labelledby="home-visit-bag-title" data-supplier="SkillShop">
+        <figure class="product-art"><img src="./art/home-visit-bag.svg" width="576" height="360" alt="" decoding="async"><figcaption>Illustration</figcaption></figure>
+        <div class="item-body">
+          <div class="item-text"><p class="supplier">SkillShop</p><h3 id="home-visit-bag-title">CorrMed home visit bag</h3><p class="detail">Ask SkillShop for the current model, pouches and delivery.</p></div>
+          <div class="pricing"><p class="price enquiry-price">Ask the supplier</p><p class="price-note">No direct link to the current model.</p></div>
+          <div class="item-actions"><div class="source-links"><a data-source data-primary href="https://skillshop.ie/pages/contact" target="_blank" rel="noopener noreferrer">Contact SkillShop<span class="ext" aria-hidden="true"></span><span class="sr"> (opens in a new tab)</span></a><a data-source href="https://skillshop.ie/pages/corrmed" target="_blank" rel="noopener noreferrer">Supplier’s CorrMed range<span class="ext" aria-hidden="true"></span><span class="sr"> (opens in a new tab)</span></a></div>
+          <button class="save js-only" type="button" hidden aria-pressed="false" aria-label="Save CorrMed home visit bag to your shortlist"><span class="save-sign" aria-hidden="true">+</span><span class="save-text">Save to shortlist</span></button></div>
         </div>
       </article></li>
-    </ul>
+      <li><article class="item" id="bp-monitor" aria-labelledby="bp-monitor-title" data-supplier="HEINE">
+        <figure class="product-art"><img src="./art/blood-pressure-monitor.svg" width="576" height="360" alt="" decoding="async"><figcaption>Illustration</figcaption></figure>
+        <div class="item-body">
+          <div class="item-text"><p class="supplier">HEINE</p><h3 id="bp-monitor-title">GAMMA G5 BP monitor</h3><p class="detail">Manual monitor with adult cuff and case. M-000.09.230.</p></div>
+          <div class="pricing"><p class="price" data-unit-price>€107.01 <small>each</small></p><p class="price-note">Incl. VAT. Delivery extra.</p></div>
+          <div class="item-actions"><div class="source-links"><a data-source data-primary href="https://shop.heine.com/ie-en/HEINE-GAMMA-G5-Sphygmomanometer/206628" target="_blank" rel="noopener noreferrer">HEINE shop (Ireland)<span class="ext" aria-hidden="true"></span><span class="sr"> (opens in a new tab)</span></a><a data-source data-pdf href="https://www.heine.com/fileadmin/en_GB/Documents/Catalogue/2025/HEINE-Master-catalogue-2025-EN.pdf#page=102" target="_blank" rel="noopener noreferrer">Manufacturer catalogue (PDF)<span class="ext" aria-hidden="true"></span><span class="sr"> (opens in a new tab)</span></a></div>
+          <button class="save js-only" type="button" hidden aria-pressed="false" aria-label="Save GAMMA G5 BP monitor to your shortlist"><span class="save-sign" aria-hidden="true">+</span><span class="save-text">Save to shortlist</span></button></div>
+        </div>
+      </article></li>
+      </ul>
+    </div>
+    <p class="catalogue-note">Retail prices checked <time datetime="2026-12-07">7 December 2026</time>. Follow the links for product photos, current prices and stock.</p>
   </section>
   <section id="shortlist" class="wrap list-section js-only" hidden aria-labelledby="shortlist-title">
     <div class="list-box">
-      <p class="kicker">Your workspace</p><h2 id="shortlist-title" tabindex="-1">Your shortlist</h2>
+      <h2 id="shortlist-title" tabindex="-1">Your shortlist</h2>
       <p id="empty-list">Nothing saved yet. Choose “Save to shortlist” beside an item.</p>
       <div id="list-active" hidden>
         <p class="list-help">Tick each item once you’ve checked its price with the supplier.</p>
         <div class="progress-label"><span id="progress-count"></span><strong id="percent"></strong></div>
         <progress id="price-progress" aria-label="Prices you have checked" value="0" max="1"></progress>
-        <ul class="saved-list" id="saved-items"></ul>
+        <ul class="saved-list" id="saved-items" role="list"></ul>
         <div class="list-actions"><button type="button" class="action print-btn" id="print-list">Print shortlist</button><button type="button" class="plain-btn" id="clear-list">Clear list</button></div>
       </div>
       <p class="privacy-note">Your list stays on this page. Print it to keep a copy. Nothing is ordered or sent.</p>
@@ -86,16 +91,16 @@
   </section>
   <section class="wrap market-facts" aria-label="Group prices and local suppliers">
     <details class="fold" id="group-quotes" open><summary><span id="quotes-title">Prices for ten</span><span class="fold-note">None published</span></summary>
-      <p>There’s no confirmed public price for ten units of any listed item. We publish a group price only with its VAT, delivery, expiry and ordering terms.</p>
+      <p>There’s no confirmed group quote for ten units of any listed item. We publish a group price only with its VAT, delivery, expiry and ordering terms.</p>
       <table class="quote-table"><caption class="sr">Public group quotes</caption><thead><tr><th scope="col">Supplier</th><th scope="col">Item</th><th scope="col">Price for 10</th><th scope="col">Ordering link</th></tr></thead><tbody id="active-quote-rows"><tr><td colspan="4">No public group quotes.</td></tr></tbody></table>
     </details>
     <details class="fold" id="local-suppliers" open><summary><span id="referrals-title">Local supplier referrals</span><span class="fold-note">4 contacts</span></summary>
       <p>These manufacturers directed enquiries to local suppliers. A referral does not confirm a product, price or stock.</p>
-      <ul class="local-list" id="referral-rows">
-        <li><span>CorrMed</span><a href="https://skillshop.ie/pages/corrmed" target="_blank" rel="noopener noreferrer">SkillShop<span class="sr">, CorrMed range (opens in a new tab)</span><span class="ext" aria-hidden="true"></span></a></li>
-        <li><span>HEINE</span><a href="https://derekboydmedical.ie/products/" target="_blank" rel="noopener noreferrer">Derek Boyd Medical<span class="sr">, products (opens in a new tab)</span><span class="ext" aria-hidden="true"></span></a></li>
-        <li><span>Keeler</span><a href="https://hsl.ie/contact-hospital-services-limited/" target="_blank" rel="noopener noreferrer">Hospital Services Limited<span class="sr">, contact (opens in a new tab)</span><span class="ext" aria-hidden="true"></span></a></li>
-        <li><span>Timesco</span><a href="https://firstaidshop.ie/" target="_blank" rel="noopener noreferrer">First Aid Shop<span class="sr">, shop (opens in a new tab)</span><span class="ext" aria-hidden="true"></span></a></li>
+      <ul class="local-list" id="referral-rows" role="list">
+        <li><span>CorrMed</span><a data-source href="https://skillshop.ie/pages/corrmed" target="_blank" rel="noopener noreferrer">SkillShop<span class="ext" aria-hidden="true"></span><span class="sr"> (opens in a new tab)</span></a></li>
+        <li><span>HEINE</span><a data-source href="https://derekboydmedical.ie/products/" target="_blank" rel="noopener noreferrer">Derek Boyd Medical<span class="ext" aria-hidden="true"></span><span class="sr"> (opens in a new tab)</span></a></li>
+        <li><span>Keeler</span><a data-source href="https://hsl.ie/contact-hospital-services-limited/" target="_blank" rel="noopener noreferrer">Hospital Services Limited<span class="ext" aria-hidden="true"></span><span class="sr"> (opens in a new tab)</span></a></li>
+        <li><span>Timesco</span><a data-source href="https://firstaidshop.ie/" target="_blank" rel="noopener noreferrer">First Aid Shop<span class="ext" aria-hidden="true"></span><span class="sr"> (opens in a new tab)</span></a></li>
       </ul>
     </details>
     <p class="terms">Free to use. No commission, paid placement or membership fee. You buy directly from the supplier, who handles delivery, returns and warranty.</p>

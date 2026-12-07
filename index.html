@@ -3,109 +3,56 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Dr Sahl Musa, GP registrar in Ireland. Professional experience and contact details.">
+  <title>General practice · Dr Sahl Musa</title>
+  <meta name="description" content="Browse practice equipment, find GP training resources and explore the projects and professional profile of Dr Sahl Musa.">
   <link rel="canonical" href="https://sahl.ie/">
-  <title>Dr Sahl Musa | GP Registrar</title>
   <link rel="icon" href="brand/editorial-favicon.svg" type="image/svg+xml">
-  <style>
-    :root {
-      color-scheme:light;
-      --paper:#f6f6f0; --ink:#192720; --muted:#43534a; --green:#245942;
-      --sage:#dfe8dd; --line:#b9c5b9; --footer:#eaece5;
-      --gutter:clamp(1.25rem,5vw,4rem); --max:60rem;
-      font:100%/1.56 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-      color:var(--ink); background:var(--paper);
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="home.css">
+  <script>
+    if (['#experience', '#contact'].includes(location.hash)) {
+      location.replace('cv/' + location.hash);
     }
-    *,*::before,*::after {box-sizing:border-box}
-    body {margin:0}
-    h1,h2,h3,p,ul {margin:0}
-    h1,h2,h3 {line-height:1.04;text-wrap:balance}
-    .shell,main>section,main>header>div {width:min(calc(100% - var(--gutter)*2),var(--max));margin-inline:auto}
-    a {color:var(--green);text-underline-offset:.2em}
-    a:hover {text-decoration-thickness:.13em}
-    :focus-visible {outline:2px solid currentColor;outline-offset:4px}
-    .skip {position:absolute;z-index:2;top:1rem;left:1rem;padding:.65rem 1rem;background:var(--paper);transform:translateY(-200%)}
-    .skip:focus {transform:none}
-    .mast {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;min-height:4rem;gap:0 1rem}
-    .sign {font-size:.92rem;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
-    .mast nav {display:flex;gap:clamp(.6rem,2.4vw,1.8rem)}
-    .mast a {min-height:2.75rem;display:inline-flex;align-items:center;font-size:.88rem;text-decoration:none}
-    .mast a:hover {text-decoration:underline}
-    main>header {border-block:1px solid var(--line);background:var(--sage);padding-block:clamp(3rem,10vw,8rem)}
-    h1 {font-size:clamp(2.85rem,9vw,6.1rem);letter-spacing:-.069em;font-weight:690}
-    main>header p {font-size:clamp(1.05rem,3vw,1.45rem);margin-top:.8rem;color:var(--muted)}
-    main>section {padding-block:clamp(2.1rem,6vw,4rem)}
-    h2 {font-size:clamp(1.7rem,4vw,2.7rem);font-weight:655;letter-spacing:-.055em;margin-bottom:1.15rem}
-    main>section + section {border-top:1px solid var(--line)}
-    main ul {list-style:none;padding:0}
-    main li {display:grid;grid-template-columns:minmax(7.5rem,1fr) minmax(0,2fr);grid-template-areas:"location description" "date description";align-items:start;gap:.22rem 1.4rem;padding:1.08rem 0;border-top:1px solid var(--line)}
-    main li:last-child {border-bottom:1px solid var(--line)}
-    main li h3 {grid-area:location;font-size:1.1rem;letter-spacing:-.025em}
-    main li .dates {grid-area:date;color:var(--muted);font-size:.9rem;font-variant-numeric:tabular-nums}
-    main li p:last-child {grid-area:description;max-width:37rem;color:var(--muted)}
-    section[aria-labelledby="contact"] p + p {margin-top:.65rem}
-    footer {background:var(--footer);border-top:1px solid var(--line)}
-    footer section {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 1.5rem;padding-block:1rem}
-    footer h2 {font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin:0;color:var(--muted)}
-    footer a {min-height:2.75rem;display:inline-flex;align-items:center;gap:.45rem;font-weight:650;font-size:.95rem;text-decoration:none}
-    footer a:hover {text-decoration:underline}
-    .star {position:relative;display:inline-block;width:1em;height:1em;color:var(--green);flex:none}
-    .star i {position:absolute;inset:calc(50% - 1px) 0 auto;height:2px;border-radius:1px;background:currentColor;transform:rotate(var(--r,0deg))}
-    .star i:nth-child(2){--r:45deg}.star i:nth-child(3){--r:90deg}.star i:nth-child(4){--r:135deg}
-    @media(max-width:35rem) {
-      main li {grid-template-columns:1fr;grid-template-areas:"location" "date" "description";gap:.34rem}
-      .mast nav {gap:.8rem}
-    }
-    @media print {
-      .mast nav,.skip,footer {display:none}
-      main>header {padding-block:1.5rem;background:white}
-      main>section {break-inside:avoid}
-    }
-  </style>
-  <link rel="stylesheet" href="profile-nav.css">
+  </script>
 </head>
-<body>
+<body class="portal">
   <a class="skip" href="#main">Skip to content</a>
-  <div class="mast shell">
-    <a class="sign" href="index.html"><img src="brand/editorial-primary-light.svg" alt="Dr Sahl Musa" width="157" height="30"></a>
-    <nav aria-label="Profile navigation"><a href="#experience">Experience</a><a href="education/">Education</a><a href="market/">Market</a><a href="#contact">Contact</a></nav>
-  </div>
-  <main id="main" tabindex="-1">
-    <header><div>
-      <h1>Dr Sahl Musa</h1>
-      <p>GP registrar in Ireland</p>
-    </div></header>
-    <section aria-labelledby="experience">
-      <h2 id="experience">Professional experience</h2>
-      <ul>
-        <li>
-          <h3>Ireland</h3>
-          <p class="dates">2022–present</p>
-          <p>General practice training, with previous roles in emergency medicine and hospital medicine.</p>
-        </li>
-        <li>
-          <h3>Saudi Arabia</h3>
-          <p class="dates">2016–2022</p>
-          <p>Emergency medicine and health service leadership in the southern region.</p>
-        </li>
-        <li>
-          <h3>Sudan</h3>
-          <p class="dates">2014–2016</p>
-          <p>Early clinical work in ambulance services, emergency departments and intensive care.</p>
-        </li>
-      </ul>
-    </section>
-    <section aria-labelledby="contact">
-      <h2 id="contact">Contact</h2>
-      <p>I’m preparing a project and welcome enquiries from suppliers.</p>
-      <p><a href="mailto:me@sahl.ie">me@sahl.ie</a></p>
-    </section>
+  <header class="header"><div class="wrap nav">
+    <a class="brand" href="./" aria-label="Dr Sahl Musa, home"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="brand/editorial-primary-dark.svg">
+      <img src="brand/editorial-primary-light.svg" alt="Dr Sahl Musa" width="157" height="30">
+    </picture></a>
+    <span class="location">Mid-West Ireland</span>
+  </div></header>
+  <main id="main" class="wrap" tabindex="-1">
+    <div class="introduction">
+      <h1>General practice</h1>
+      <p>For GP trainees, clinicians and suppliers.</p>
+    </div>
+    <nav class="destinations" aria-label="Explore the site">
+      <a class="destination market-card" href="equipment-suppliers/" aria-labelledby="market-name" aria-describedby="market-description">
+        <span class="illustration" aria-hidden="true"><span class="case"><i></i></span></span>
+        <span class="card-copy"><strong id="market-name">Equipment market</strong>
+          <span id="market-description">Browse clinical tools, compare suppliers and build a shortlist for your practice.</span>
+        </span>
+        <span class="card-action" aria-hidden="true">Browse the catalogue</span>
+      </a>
+      <a class="destination education-card" href="education/" aria-labelledby="education-name" aria-describedby="education-description">
+        <span class="illustration" aria-hidden="true"><span class="book"><i></i><b></b></span></span>
+        <span class="card-copy"><strong id="education-name">Education</strong>
+          <span id="education-description">Find clinical references, training guides and reading for Irish general practice.</span>
+        </span>
+        <span class="card-action" aria-hidden="true">Explore the library</span>
+      </a>
+      <a class="destination profile-card" id="experience" href="cv/" aria-labelledby="profile-name" aria-describedby="profile-description">
+        <span class="illustration" aria-hidden="true"><span class="folio"><i></i></span></span>
+        <span class="card-copy"><strong id="profile-name">Projects &amp; CV</strong>
+          <span id="profile-description">Explore my work on access to care in Limerick and read my professional profile.</span>
+        </span>
+        <span class="card-action" aria-hidden="true">View my work</span>
+      </a>
+    </nav>
   </main>
-  <footer>
-    <section class="shell" aria-labelledby="related">
-      <h2 id="related">Related links</h2>
-      <div class="related-links"><a href="education/">Education and clinical resources</a><a href="market/">Market and suppliers</a><a href="https://stellarmed.ie/gpos/">GPOS public demo</a><a href="https://saniya.ie/">Dr Saniya Manzoor Bhat · CV</a></div>
-    </section>
-  </footer>
+  <footer class="footer"><div class="wrap foot"><span>Dr Sahl Musa</span><a id="contact" href="mailto:me@sahl.ie">Professional contact</a></div></footer>
 </body>
 </html>

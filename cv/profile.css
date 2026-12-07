@@ -1,0 +1,24 @@
+.profile { padding-bottom: 2rem; }
+.profile-intro { padding: clamp(3rem, 7vw, 5.6rem) 0 clamp(2.3rem, 5vw, 3.8rem); }
+.profile-intro h1 { margin: 0; }
+.profile-intro p { margin: .65rem 0 0; color: var(--secondary); font-size: clamp(1.1rem, 2.3vw, 1.4rem); }
+.profile > section { border-top: 1px solid var(--line); padding: clamp(1.8rem, 4.5vw, 3rem) 0; scroll-margin-top: 1rem; }
+.profile h2 { margin: 0 0 1.1rem; }
+.history { margin: 0; }
+.history div { display: grid; grid-template-columns: minmax(8.5rem, 1fr) minmax(0, 3fr); gap: 1.75rem; padding: 1rem 0; }
+.history div + div { border-top: 1px solid var(--line); }
+.history dt { font-size: 1.08rem; font-weight: 650; }
+.history dt span { display: block; color: var(--secondary); margin-top: .12rem; font-size: .92rem; font-weight: 400; }
+.history dd { margin: 0; color: var(--secondary); max-width: 61ch; }
+.profile .tiles { margin: 0; }
+.profile .tiles article { padding: clamp(1.25rem, 3vw, 2rem); }
+@media (max-width: 40rem) {
+  .history div { grid-template-columns: 1fr; gap: .45rem; }
+  .history dt span { display: inline; margin-left: .55rem; }
+}
+@media print {
+  .header, .footer, .skip { display: none; }
+  .profile { width: 100%; }
+  .profile-intro, .profile > section { padding: 1rem 0; }
+  .history div, article { break-inside: avoid; }
+}

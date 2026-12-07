@@ -86,3 +86,15 @@ progress::-webkit-progress-bar{background:var(--line);border-radius:8px}progress
  .save,.rail-tools,.ext,.product-art{display:none!important}.rail{overflow:visible}.items{display:block}.item{margin-bottom:.45rem;break-inside:avoid}
 }
 @media(forced-colors:active){progress,.save-sign,.rail-arrows button{border:1px solid ButtonText}.fold summary::after{border-color:CanvasText}}
+
+/* Product photographs are sourced; other listings link to the original gallery. */
+.product-art.actual-photo{display:flex;flex-direction:column;justify-content:center;overflow:hidden;background:#fff}
+.actual-photo img{width:100%;height:auto;max-height:100%;object-fit:contain;flex:1;min-height:0}
+.actual-photo figcaption{position:relative;inset:auto;align-self:stretch;border-radius:0;text-align:center;padding:.34rem .42rem;flex-shrink:0;font-size:.67rem;background:var(--panel)}
+.actual-photo figcaption a{text-underline-offset:.12em}
+.product-source{background:var(--panel)}
+.product-source a{display:flex;align-items:flex-start;justify-content:center;flex-direction:column;gap:.45rem;min-height:100%;width:100%;padding:1.2rem clamp(1.05rem,3vw,1.66rem);text-decoration:none;border-radius:inherit}
+.product-source a:hover strong{text-decoration:underline;text-underline-offset:.22em}
+.product-source small{color:var(--secondary);font-size:.77rem;letter-spacing:.04em}
+.product-source strong{font-size:clamp(1rem,2.1vw,1.27rem);letter-spacing:-.02em;color:var(--ink)}
+.product-source .ext{margin-left:.42em}
